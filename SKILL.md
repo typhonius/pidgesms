@@ -38,6 +38,7 @@ pidge status <message-id>
 
 ```bash
 pidge inbox
+pidge inbox --unread
 pidge inbox --json
 ```
 
