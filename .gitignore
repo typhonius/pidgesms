@@ -1,0 +1,4 @@
+.clawhub/
+.env
+*.bak
+.DS_Store
